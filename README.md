@@ -54,3 +54,7 @@ of the game itself: open `game/index.html?shot=play`, `?shot=start`,
   hairpin|finish`) used for the screenshots.
 - `screenshots/` — the four screenshots of the game.
 - `vendor/makefun-game.ts` — the kit's dossier library, unchanged.
+
+[![make.fun](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/Iruwae/best-racing-game-20261202-2000-r5/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/Iruwae/best-racing-game-20261202-2000-r5/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)

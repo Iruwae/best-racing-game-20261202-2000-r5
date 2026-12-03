@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Sunny Day GP — a bright daytime 3D Formula street-circuit race. 3 laps, 4 cars, hand-drawn software 3D.">
+<title>Sunny Day GP — 3D Formula Street Circuit</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="game-canvas"></canvas>
+
+  <!-- Top-left: lap, time, position -->
+  <div id="hud-topleft" class="panel">
+    <div id="hud-lap" class="lap">LAP 1/3</div>
+    <div id="hud-time" class="time">00:00.000</div>
+    <div id="hud-pos" class="pos">POS 3/4</div>
+  </div>
+
+  <!-- Top-centre: sector pill -->
+  <div id="hud-sector" class="sector-pill">SECTOR 1</div>
+
+  <!-- Top-right: minimap -->
+  <div id="hud-topright" class="panel minimap-panel">
+    <canvas id="minimap" width="200" height="130"></canvas>
+    <div class="minimap-caption">SUNNY DAY GP &middot; 3 LAPS</div>
+  </div>
+
+  <!-- Bottom-left: speed + gear -->
+  <div id="hud-bottomleft" class="panel speed-panel">
+    <div class="speed-row">
+      <span id="hud-speed" class="speed">0</span>
+      <span class="speed-unit">km/h</span>
+    </div>
+    <div id="hud-gear" class="gear">GEAR 1</div>
+  </div>
+
+  <!-- Bottom-centre: tyres, fuel, DRS -->
+  <div id="hud-bottomcentre" class="panel race-panel">
+    <span class="tyre-chip soft">SOFT</span>
+    <span class="tyre-chip">MEDIUM</span>
+    <span class="tyre-chip">HARD</span>
+    <span class="fuel-wrap">
+      <span id="hud-fuel-text">FUEL 78%</span>
+      <span class="fuel-bar"><span id="hud-fuel-fill"></span></span>
+    </span>
+    <span id="hud-drs" class="drs off">DRS</span>
+  </div>
+
+  <!-- Bottom-right: controls + ERS -->
+  <div id="hud-bottomright" class="panel controls-panel">
+    <div>[A] DRS &middot; [RB] ERS</div>
+    <div id="hud-ers">ERS: 54%</div>
+    <div class="hint">Arrows / WASD to drive &middot; R restart</div>
+  </div>
+
+  <!-- Countdown -->
+  <div id="hud-countdown" class="countdown">3</div>
+
+  <!-- Finish banner -->
+  <div id="hud-finish" class="finish" style="display:none">
+    <div class="finish-title">&#127937; RACE FINISHED &#127937;</div>
+    <div class="finish-time">TIME <span id="hud-finish-time">02:41.900</span></div>
+    <button id="hud-restart" type="button">RACE AGAIN (R)</button>
+  </div>
+
+  <!-- Touch controls -->
+  <div id="touch-controls">
+    <button type="button" data-key="left" aria-label="Steer left">&#9664;</button>
+    <button type="button" data-key="right" aria-label="Steer right">&#9654;</button>
+    <button type="button" data-key="down" aria-label="Brake">BRAKE</button>
+    <button type="button" data-key="up" aria-label="Accelerate">GAS</button>
+  </div>
+</div>
+<script src="src/math3d.js"></script>
+<script src="src/track.js"></script>
+<script src="src/car.js"></script>
+<script src="src/rivals.js"></script>
+<script src="src/render.js"></script>
+<script src="src/game.js"></script>
+<script src="src/shots.js"></script>
+</body>
+</html>
